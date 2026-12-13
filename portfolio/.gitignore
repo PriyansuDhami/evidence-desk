@@ -1,0 +1,9 @@
+.venv/
+state/
+node_modules/
+dist/
+.npm/
+__pycache__/
+*.tsbuildinfo
+*.log
+.docker/
